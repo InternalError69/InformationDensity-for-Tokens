@@ -18,5 +18,19 @@
     "rarest_positive": 9
    }
   }
+ },
+ "A": {
+  "A1_cells_lower": 5,
+  "n": 9,
+  "threshold": 8,
+  "p_sign": 0.5,
+  "A1_cells_lower_ci_excludes_0": 4,
+  "A2_cells_ordered": 5,
+  "median_cost_pct": {
+   "parallel10": 0.6092701060797845,
+   "parallel3-100": -0.4515098680129781,
+   "parallel3": -0.5377703089272989
+  },
+  "excluded_sentences": []
  }
 }

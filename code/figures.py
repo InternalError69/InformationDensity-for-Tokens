@@ -100,6 +100,26 @@ def language_profile():
     save(fig, "figA1_language_profile")
 
 
+def training_size():
+    d = pd.read_csv(RES / "explore_datasize.csv")
+    sizes = ["parallel10", "parallel3-100", "parallel3"]
+    fig, axs = plt.subplots(1, 3, figsize=(6.9, 2.3), sharey=True)
+    for ax, (L, t) in zip(axs, (("EN", "English"), ("AR", "Arabic"), ("ZH", "Chinese"))):
+        ax.axhline(0, color=INK2, lw=.8, zorder=1)
+        for k, (a, n, c, mk) in enumerate((("bpe", "BPE", BLUE, "o"), ("unigram", "Unigram", ORANGE, "s"),
+                                           ("superbpe", "SuperBPE", AQUA, "^"))):
+            g = d[(d.lang == L) & (d.algo == a)].set_index("corpus").loc[sizes]
+            x = np.arange(3) + (k - 1) * .09
+            ax.vlines(x, g.lo, g.hi, color=c, lw=1.2, zorder=2)
+            ax.plot(x, g.cost_pct, color=c, lw=1.6, marker=mk, ms=5, mec="white", mew=.7, label=n, zorder=3)
+        ax.set_title(t, fontsize=8.5, fontweight="bold"); ax.set_xticks(range(3), ["small", "medium", "large"])
+        ax.set_xlabel("training text"); ax.grid(axis="x", visible=False)
+    axs[0].set_ylabel("sentence bits, 65k vs. 32k\nvocabulary (%)")
+    axs[0].legend(frameon=False, fontsize=6.5, loc="upper right")
+    fig.tight_layout(w_pad=.8)
+    save(fig, "figA2_training_size")
+
+
 if __name__ == "__main__":
     FIG.mkdir(parents=True, exist_ok=True)
-    density_vs_uniformity(); vocab_sweep(); language_profile()
+    density_vs_uniformity(); vocab_sweep(); language_profile(); training_size()
