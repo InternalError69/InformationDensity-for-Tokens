@@ -1,0 +1,22 @@
+{
+ "B": {
+  "B1_cells_rho_gt_0": 0,
+  "B2_cells_rarest_positive": 9,
+  "n": 30,
+  "threshold": 20,
+  "by_algo": {
+   "bpe": {
+    "rho_gt_0": 0,
+    "rarest_positive": 0
+   },
+   "unigram": {
+    "rho_gt_0": 0,
+    "rarest_positive": 0
+   },
+   "superbpe": {
+    "rho_gt_0": 0,
+    "rarest_positive": 9
+   }
+  }
+ }
+}
