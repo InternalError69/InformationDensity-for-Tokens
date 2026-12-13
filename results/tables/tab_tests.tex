@@ -1,0 +1,14 @@
+\begin{tabular}{llccc}
+\toprule
+ & Prediction & Result & $p_{\mathrm{Holm}}$ & Supported \\
+\midrule
+P2a & $\rho$(variance, density) $\geq .7$ & 0.69 [0.51, 0.81] & -- & no \\
+P2b & $-.5 <$ slope $< 0$ & $-$0.67 [$-$0.79, $-$0.56] & -- & no \\
+P2c & $|\rho$(CV, premium)$| < .3$ & 0.76 [0.62, 0.86] & -- & no \\
+P3a & bits/token rises with $V$, $\geq$27/30 & 30/30 & $<$.001 & yes \\
+P3b & best quality at $V \leq$ 49k, $\geq$23/30 & 25/30 & .009 & yes \\
+P3c & CV falls with $V$, $\geq$20/30 & 30/30 & $<$.001 & yes \\
+P3d & $\Delta$CV coefficient $> 0$ & $-41.3$ & .009 & no \\
+P3e & SuperBPE denser, lower CV & 36/50 & .004 & yes \\
+\bottomrule
+\end{tabular}
