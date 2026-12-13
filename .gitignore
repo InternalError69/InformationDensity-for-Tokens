@@ -1,0 +1,13 @@
+# whitelist: only these are tracked
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/preregistration.md
+!/code/
+!/results/
+/results/raw/
+/results/*.log
+__pycache__/
+*.pyc
