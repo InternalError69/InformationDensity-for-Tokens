@@ -1,0 +1,135 @@
+{
+ "languages": [
+  "AR",
+  "DE",
+  "EN",
+  "FI",
+  "FR",
+  "KO",
+  "PL",
+  "RU",
+  "TR"
+ ],
+ "excluded_sentences": [
+  161,
+  340,
+  548
+ ],
+ "median_over_languages": {
+  "first_piece_bits_all_words": {
+   "bpe_8192": 8.949,
+   "bpe_32768": 10.035,
+   "bpe_49152": 10.289,
+   "bpe_65536": 10.455,
+   "bpe_81920": 10.578,
+   "superbpe_8192": 8.919,
+   "superbpe_32768": 10.365,
+   "superbpe_49152": 10.808,
+   "superbpe_65536": 11.101,
+   "superbpe_81920": 11.38,
+   "unigram_8192": 7.988,
+   "unigram_32768": 9.339,
+   "unigram_49152": 9.715,
+   "unigram_65536": 9.937,
+   "unigram_81920": 10.098
+  },
+  "first_piece_bits_multi_words": {
+   "bpe_8192": 10.181,
+   "bpe_32768": 11.653,
+   "bpe_49152": 12.007,
+   "bpe_65536": 12.259,
+   "bpe_81920": 12.369,
+   "superbpe_8192": 9.93,
+   "superbpe_32768": 11.557,
+   "superbpe_49152": 12.002,
+   "superbpe_65536": 12.262,
+   "superbpe_81920": 12.38,
+   "unigram_8192": 8.756,
+   "unigram_32768": 11.184,
+   "unigram_49152": 11.624,
+   "unigram_65536": 11.763,
+   "unigram_81920": 11.93
+  },
+  "later_piece_bits": {
+   "bpe_8192": 3.787,
+   "bpe_32768": 5.173,
+   "bpe_49152": 5.725,
+   "bpe_65536": 5.812,
+   "bpe_81920": 5.833,
+   "superbpe_8192": 4.402,
+   "superbpe_32768": 6.341,
+   "superbpe_49152": 7.418,
+   "superbpe_65536": 7.858,
+   "superbpe_81920": 8.254,
+   "unigram_8192": 3.985,
+   "unigram_32768": 5.551,
+   "unigram_49152": 5.915,
+   "unigram_65536": 6.108,
+   "unigram_81920": 6.268
+  },
+  "lag1_corr_within_word": {
+   "bpe_8192": 0.185,
+   "bpe_32768": 0.114,
+   "bpe_49152": 0.132,
+   "bpe_65536": 0.171,
+   "bpe_81920": 0.188,
+   "superbpe_8192": 0.105,
+   "superbpe_32768": -0.029,
+   "superbpe_49152": -0.012,
+   "superbpe_65536": 0.003,
+   "superbpe_81920": 0.048,
+   "unigram_8192": 0.089,
+   "unigram_32768": -0.06,
+   "unigram_49152": -0.093,
+   "unigram_65536": -0.104,
+   "unigram_81920": -0.124
+  },
+  "first_word_bits": {
+   "bpe_8192": 31.936,
+   "bpe_32768": 32.386,
+   "bpe_49152": 32.161,
+   "bpe_65536": 32.001,
+   "bpe_81920": 32.048,
+   "superbpe_8192": 15.587,
+   "superbpe_32768": 16.337,
+   "superbpe_49152": 16.753,
+   "superbpe_65536": 16.945,
+   "superbpe_81920": 17.124,
+   "unigram_8192": 15.133,
+   "unigram_32768": 15.649,
+   "unigram_49152": 15.842,
+   "unigram_65536": 15.924,
+   "unigram_81920": 15.867
+  }
+ },
+ "lag1_corr_within_word_all_models": {
+  "median": 0.07466414478273839,
+  "share_positive": 0.6814814814814815,
+  "min": -0.24084971984613346,
+  "max": 0.27733470007207633
+ },
+ "check_A_shape_32768_to_65536": {
+  "parallel10": {
+   "D1_rises": 9,
+   "CV_falls": 8,
+   "n": 9
+  },
+  "parallel3-100": {
+   "D1_rises": 9,
+   "CV_falls": 9,
+   "n": 9
+  },
+  "parallel3": {
+   "D1_rises": 9,
+   "CV_falls": 9,
+   "n": 9
+  }
+ },
+ "unk_share": {
+  "n_models": 262,
+  "n_with_unk_token": 138,
+  "max": 0.0103605,
+  "model_at_max": "goldfish-models/guj_gujr_1000mb",
+  "median": 0.0
+ }
+}
