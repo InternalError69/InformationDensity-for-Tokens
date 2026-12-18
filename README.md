@@ -29,4 +29,4 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python code/extras.py
 ```
 
-Runs on CPU (about 75 s per model including download).
+Runs on CPU (about 75 s per model including download)
